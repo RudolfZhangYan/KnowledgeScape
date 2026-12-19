@@ -1,6 +1,6 @@
 # KnowledgeScape · 知境
 
-**[立即访问 | Visit Now](https://github.com/RudolfZhangYan/KnowledgeScape)**
+**[立即访问 | Visit Now](https://rudolfzhangyan.github.io/KnowledgeScape/)**
 
 **Making knowledge a world to explore.**
 

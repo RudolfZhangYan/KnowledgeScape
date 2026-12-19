@@ -41,6 +41,10 @@ If you have the v0.20 standalone HTML file, open it directly in a desktop browse
 
 The preview draws on OpenBible, Theographic, UBS Bible Routes, Natural Earth, Historical Basemaps, and other sources listed in the app. The project aims to open-source its software. Redistribution rights for some materials, including Bible editions, are still under review. No blanket license is offered for third-party content.
 
+## Acknowledgements
+
+Special thanks to Brother Mingqiang for his inspiration and valuable suggestions on interaction design.
+
 ## Help improve BibleGIS
 
 Corrections are welcome in GitHub Issues. Include the **version, passage, place name, what you saw, and your suggested correction**. For historical or geographical claims, please add a source readers can consult. For interface issues, include your browser and steps to reproduce the problem.

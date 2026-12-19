@@ -43,8 +43,24 @@
 
 预览版参考了 OpenBible、Theographic、UBS Bible Routes、Natural Earth、Historical Basemaps 等资料，详细来源见应用内说明。知境计划开放软件源代码，部分资料（包括经文版本）的再分发权限仍在核实中。第三方内容各自适用其原有许可。
 
+## 致谢
+
+特别感谢明强弟兄为本项目提供创作灵感与宝贵的交互设计建议。
+
 ## 一起校订经纬
 
 欢迎通过 GitHub Issues 提交勘误。请写明**版本、经文出处、地名、目前的显示结果和修改建议**。涉及历史或地理判断时，请附上可供查核的资料。若遇到操作问题，请注明浏览器和复现步骤。
 
 [阅读双语公告](ANNOUNCEMENT.md) · [English](README.md)
+
+---
+
+**知境 · KnowledgeScape**
+
+让知识成为可以探索的世界。
+
+Designed by Rudolf Zhang · Est. 2026
+
+Contact: rudolfzhang@outlook.com
+
+*Soli Deo Gloria · 唯独荣耀归于神*

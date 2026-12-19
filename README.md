@@ -1,5 +1,7 @@
 # KnowledgeScape · 知境
 
+**[立即访问 | Visit Now](https://github.com/RudolfZhangYan/KnowledgeScape)**
+
 **Making knowledge a world to explore.**
 
 [简体中文](README.zh-CN.md) · [First project announcement](ANNOUNCEMENT.md#english)
